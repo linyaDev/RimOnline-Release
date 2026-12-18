@@ -6,8 +6,7 @@
 Обычно ставить отсюда руками не нужно: лаунчер сам скачивает ту версию, которую ждёт сервер.
 Установка и лаунчер — в [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
 
-**[Все релизы](../../releases)** — самый новый сверху. Новые версии выходят как пре-релизы, поэтому
-отметка «Latest» у GitHub указывает на старую версию.
+**[Последний релиз](../../releases/latest)** · [все релизы](../../releases)
 
 ## Лицензия
 
@@ -24,8 +23,7 @@ only (`vX.Y.Z` tags). The source is not published here.
 You normally do not install from here by hand: the launcher downloads the version the server
 expects. Installation and the launcher are in [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
 
-**[All releases](../../releases)** — newest on top. New versions are published as pre-releases, so
-GitHub's "Latest" mark points at an old one.
+**[Latest release](../../releases/latest)** · [all releases](../../releases)
 
 ## License
 
