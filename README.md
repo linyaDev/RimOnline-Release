@@ -1,10 +1,10 @@
-# Rim Onlain — релизы мода
+# Rim Online — релизы мода
 
-Здесь лежат только собранные версии мода `HSKMultiplayer` для [Rim Onlain](https://github.com/linyaDev/Rim-Onlain)
+Здесь лежат только собранные версии мода `HSKMultiplayer` для [Rim Online](https://github.com/linyaDev/Rim-Onlain)
 (теги `vX.Y.Z`). Исходники не публикуются.
 
 Обычно ставить отсюда руками не нужно: лаунчер сам скачивает ту версию, которую ждёт сервер.
-Установка и лаунчер — в [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
+Установка и лаунчер — в [Rim Online](https://github.com/linyaDev/Rim-Onlain).
 
 **[Последний релиз](../../releases/latest)** · [все релизы](../../releases)
 
@@ -15,13 +15,13 @@
 
 ---
 
-# Rim Onlain — mod releases
+# Rim Online — mod releases
 
-Built versions of the `HSKMultiplayer` mod for [Rim Onlain](https://github.com/linyaDev/Rim-Onlain)
+Built versions of the `HSKMultiplayer` mod for [Rim Online](https://github.com/linyaDev/Rim-Onlain)
 only (`vX.Y.Z` tags). The source is not published here.
 
 You normally do not install from here by hand: the launcher downloads the version the server
-expects. Installation and the launcher are in [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
+expects. Installation and the launcher are in [Rim Online](https://github.com/linyaDev/Rim-Onlain).
 
 **[Latest release](../../releases/latest)** · [all releases](../../releases)
 
