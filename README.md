@@ -1,12 +1,13 @@
-# HSK Multiplayer — релизы мода
+# Rim Onlain — релизы мода
 
-Здесь лежат только собранные версии мода `HSKMultiplayer` (теги `vX.Y.Z`). Исходники не
-публикуются.
+Здесь лежат только собранные версии мода `HSKMultiplayer` для [Rim Onlain](https://github.com/linyaDev/Rim-Onlain)
+(теги `vX.Y.Z`). Исходники не публикуются.
 
-**[Скачать последний релиз](../../releases/latest)**
+Обычно ставить отсюда руками не нужно: лаунчер сам скачивает ту версию, которую ждёт сервер.
+Установка и лаунчер — в [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
 
-Полная инструкция по установке (через лаунчер или вручную) —
-в [HSKMultiplayer-Release](https://github.com/linyaDev/HSKMultiplayer-Release).
+**[Все релизы](../../releases)** — самый новый сверху. Новые версии выходят как пре-релизы, поэтому
+отметка «Latest» у GitHub указывает на старую версию.
 
 ## Лицензия
 
@@ -15,14 +16,16 @@
 
 ---
 
-# HSK Multiplayer — mod releases
+# Rim Onlain — mod releases
 
-Built versions of the `HSKMultiplayer` mod only (`vX.Y.Z` tags). The source is not published here.
+Built versions of the `HSKMultiplayer` mod for [Rim Onlain](https://github.com/linyaDev/Rim-Onlain)
+only (`vX.Y.Z` tags). The source is not published here.
 
-**[Download the latest release](../../releases/latest)**
+You normally do not install from here by hand: the launcher downloads the version the server
+expects. Installation and the launcher are in [Rim-Onlain](https://github.com/linyaDev/Rim-Onlain).
 
-Full install instructions (launcher or by hand) are in
-[HSKMultiplayer-Release](https://github.com/linyaDev/HSKMultiplayer-Release).
+**[All releases](../../releases)** — newest on top. New versions are published as pre-releases, so
+GitHub's "Latest" mark points at an old one.
 
 ## License
 
